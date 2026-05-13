@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+
+    <color name="backgroundColor">#0F172A</color>
+    <color name="cardColor">#1E293B</color>
+
+    <color name="primaryColor">#2563EB</color>
+    <color name="primaryDark">#1D4ED8</color>
+    <color name="accentColor">#38BDF8</color>
+
+    <color name="buttonColor">#2563EB</color>
+    <color name="logoutColor">#DC2626</color>
+
+    <color name="textPrimary">#FFFFFF</color>
+    <color name="textSecondary">#CBD5E1</color>
+
+</resources>

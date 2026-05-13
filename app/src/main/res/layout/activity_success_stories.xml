@@ -1,0 +1,52 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#121212">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Success Stories"
+            android:textSize="22sp"
+            android:textColor="#FFFFFF"
+            android:layout_gravity="center"
+            android:padding="10dp"/>
+
+        <!-- STORY 1 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Electrician Course → Govt Job (₹15,000/month)"
+            android:textColor="#FFFFFF"
+            android:padding="10dp"
+            android:background="#1E1E1E"
+            android:layout_marginTop="10dp"/>
+
+        <!-- STORY 2 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Web Development → IT Company (₹25,000/month)"
+            android:textColor="#FFFFFF"
+            android:padding="10dp"
+            android:background="#1E1E1E"
+            android:layout_marginTop="10dp"/>
+
+        <!-- STORY 3 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tailoring → Own Business Started (₹12,000/month)"
+            android:textColor="#FFFFFF"
+            android:padding="10dp"
+            android:background="#1E1E1E"
+            android:layout_marginTop="10dp"/>
+
+    </LinearLayout>
+</ScrollView>

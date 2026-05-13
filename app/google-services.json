@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "593466486963",
+    "project_id": "nammaskill-1523a",
+    "storage_bucket": "nammaskill-1523a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:593466486963:android:94ddaa293d50f30bae80c6",
+        "android_client_info": {
+          "package_name": "com.example.nammaskill"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgFHAXTrFJCXPvn_lvN4SrX4NAN03WqnY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

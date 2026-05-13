@@ -1,0 +1,27 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="15dp"
+    android:orientation="vertical"
+    android:background="#1E1E1E"
+    android:layout_margin="10dp">
+
+    <TextView
+        android:id="@+id/tvTitle"
+        android:text="Course"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:id="@+id/tvDesc"
+        android:text="Description"
+        android:textColor="#CCCCCC"
+        android:paddingTop="5dp"/>
+
+    <TextView
+        android:id="@+id/tvSalary"
+        android:text="Salary"
+        android:textColor="#00FFAA"
+        android:paddingTop="5dp"/>
+</LinearLayout>
